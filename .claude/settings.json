@@ -1,0 +1,8 @@
+{
+  "description": "Claude Code settings for tierlist-voting-system project",
+  "model": "claude-3-5-sonnet-20241022",
+  "statusLine": {
+    "type": "command",
+    "command": "git branch --show-current 2>/dev/null || echo 'no git'"
+  }
+}
